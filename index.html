@@ -304,7 +304,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=09d83ffd07">
+<link rel="stylesheet" href="/assets/site.css?v=f40af3cebd">
 </head>
 <body>
 
@@ -411,12 +411,28 @@
 <!-- ─────────── NEWS（お知らせ・build_site.py が生成。手書き分は news.md） ─────────── -->
 <section class="news" id="news" aria-label="お知らせ">
   <div class="news-inner">
-    <div class="news-head"><span class="news-t">お知らせ</span><a class="news-all" href="/column/">コラム一覧</a></div>
+    <div class="news-head"><span class="news-t">お知らせ</span><a class="news-all" href="/news/">お知らせ一覧へ</a></div>
     <ul class="news-list">
+      <li><time datetime="2026-12-11">2026.12.11</time><span class="news-tag">お知らせ</span><a href="/news/nenmatsu-nenshi-2026.html">年末年始の予定（空き状況カレンダー）</a></li>
       <li><time datetime="2026-11-20">2026.11.20</time><span class="news-tag">コラム</span><a href="/column/inu-interphone.html">インターホンに吠え続ける犬——「うるさい」の前に知っておきたい仕組み</a></li>
       <li><time datetime="2026-11-20">2026.11.20</time><span class="news-tag">コラム</span><a href="/column/neko-toilet-type.html">猫が本当に好きなトイレのタイプ——大きさ・砂の種類・蓋の有無で変わる使い心地</a></li>
-      <li><time datetime="2026-10-09">2026.10.09</time><span class="news-tag">お知らせ</span><a href="/koudou-shinryo.html#pricing">行動診療の料金とお見積もりの流れを掲載しました</a></li>
     </ul>
+  </div>
+</section>
+
+<!-- 空き状況カレンダー（公開用Googleカレンダー「獣医師のおうちケア×シッター」を埋め込み） -->
+<section class="top-cal" id="calendar" aria-label="空き状況カレンダー">
+  <div class="news-inner">
+    <div class="news-head"><span class="news-t">空き状況カレンダー</span></div>
+    <p class="top-cal-key">◯：終日ご予約OK ／「16時〜 空きあり」など：その時間帯にご予約OK ／ 何も書かれていない日：ご予約不可</p>
+    <div class="news-cal">
+      <iframe src="https://calendar.google.com/calendar/embed?src=787e998500689ee0dd196bfc48fc0cfc1752a104d5c8e1e0e09db126bf61b17f%40group.calendar.google.com&amp;ctz=Asia%2FTokyo&amp;mode=MONTH&amp;hl=ja&amp;showTitle=0&amp;showPrint=0&amp;showTabs=0&amp;showCalendars=0&amp;showTz=0" title="空き状況カレンダー"></iframe>
+    </div>
+    <div class="top-cal-cta">
+      <a href="https://lin.ee/GI29kIF" target="_blank" rel="noopener" class="flow-btn">
+        <span class="line-sq">L</span>LINEで空き状況を相談する
+      </a>
+    </div>
   </div>
 </section>
 
@@ -767,6 +783,9 @@
       <div>
         <div class="flow-t">LINEでご相談</div>
         <div class="flow-d">まずはお気軽にメッセージを。状況だけのご相談でも構いません。</div>
+        <a href="https://lin.ee/GI29kIF" target="_blank" rel="noopener" class="flow-btn">
+          <span class="line-sq">L</span>LINEを開いて相談する
+        </a>
       </div>
     </div>
     <div class="flow-item">
@@ -1207,7 +1226,7 @@
   <div class="footer-fine">© Otahara Vet Clinic. All rights reserved.</div>
 </footer>
 
-<script src="/assets/site.js?v=09d83ffd07" defer></script>
+<script src="/assets/site.js?v=f40af3cebd" defer></script>
 
 </body>
 </html>
