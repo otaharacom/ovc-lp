@@ -189,6 +189,9 @@ a{color:var(--t-d);}
 .art-cta-btn:hover{background:var(--t-dd);}
 .art-cta-btn.line{background:#06C755;}
 .art-cta-btn.line:hover{background:#05a648;}
+/* 本文中のLINEボタン */
+.art-body .art-line-btn{text-align:center;margin:2em 0 0;}
+.art-body .art-line-btn .art-cta-btn{color:#fff;margin-bottom:0;}
 
 /* 記事下ナビ */
 .art-nav{
